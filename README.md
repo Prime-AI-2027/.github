@@ -10,8 +10,8 @@
 Prime AI 2027 - top AI tools and assistants - 2027 edition.
 
 ## Repositories
-- [Prime-Midjourney-2027](https://github.com/Prime-AI-2027/Prime-Midjourney-2027)
-- [Prime-Flux-2027](https://github.com/Prime-AI-2027/Prime-Flux-2027)
+- [Prime-Midjourney-Pro-2027](https://github.com/Prime-AI-2027/Prime-Midjourney-Pro-2027)
+- [Prime-Flux-Pro-2027](https://github.com/Prime-AI-2027/Prime-Flux-Pro-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
